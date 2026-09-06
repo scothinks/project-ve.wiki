@@ -1,3 +1,9 @@
+## Capture ideas for later
+
+Use the **[Ideas backlog](https://github.com/users/scothinks/projects/2)** for unscheduled features and tasks, such as [improving the text editor toolbar #81](https://github.com/scothinks/project-ve/issues/81). Search existing issues first, then create or reuse a short issue with `status:backlog`, no phase, and scope to refine before implementation. Capturing an idea does not approve implementation or require an approved plan.
+
+This visible intake Project is the exception to initiative Projects. When selected, attach the **same issue** to the suitable initiative and remove it from intake, so no stale copy remains. Initiative Projects such as AI Authoring still cover all their phases. The Ideas backlog is linked from the [Wiki Home](Home) and repository README; project access is required, while issue links are public.
+
 ## Approval starts work and tracking
 
 “Proceed with the plan” or “proceed with phase X” of a shared plan approves that scope and its routine issue/Project tracking. A phase approval covers only that phase. If we are just discussing options and scope is unclear, the agent asks one short question; it does not ask again for approval already given.
