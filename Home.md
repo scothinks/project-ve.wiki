@@ -2,9 +2,9 @@ Project VE is a learning product for individuals and organisations. This Wiki is
 
 - **[Product](Product)** — capabilities, accepted decisions and release distinctions.
 - **[Working guide](Working-guide)** — issues, initiatives, validation and handover.
-- **[AI authoring Phase 3](AI-authoring-Phase-3)** — the current focused initiative.
+- **[AI Authoring](AI-Authoring)** — the current focused initiative.
 
-[Current initiative board](https://github.com/users/scothinks/projects/1) · [Product backlog](https://github.com/scothinks/project-ve/issues?q=is%3Aopen%20label%3Astatus%3Abacklog) · [All issues](https://github.com/scothinks/project-ve/issues)
+[Initiative board (project access required)](https://github.com/users/scothinks/projects/1) · [Product backlog](https://github.com/scothinks/project-ve/issues?q=is%3Aopen%20label%3Astatus%3Abacklog) · [All issues](https://github.com/scothinks/project-ve/issues)
 
 Project VE is the product and repository. A **GitHub Project is one initiative or epic** within it; several can run when needed. Unselected work stays in the product backlog. Issues provide live progress, so this handbook does not maintain a second status list.
 

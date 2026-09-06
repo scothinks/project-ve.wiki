@@ -7,7 +7,7 @@
 3. **Deliver:** implement within the repository guardrails, attach relevant evidence and move to Review when the outcome is ready to assess.
 4. **Close:** after acceptance checks pass, mark Done, close the issue and update any changed product decision or operating guidance.
 
-A **Project represents one focused initiative/epic**. Its short description names the outcome; its linked Wiki section records scope, included issues and completion conditions. The current example is [AI authoring Phase 3](AI-authoring-Phase-3). Other backlog issues do not need speculative projects or duplicate epic tickets.
+A **Project represents one focused initiative/epic**. Its short description names the outcome; its linked Wiki section records scope, included issues and completion conditions. The current example is [AI Authoring](AI-Authoring). Other backlog issues do not need speculative projects or duplicate epic tickets.
 
 ## What to update where
 
