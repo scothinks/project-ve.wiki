@@ -1,9 +1,11 @@
-# Project VE handbook
+Project VE is a learning product for individuals and organisations. This Wiki is our shared handbook and workbook: what the product does, the decisions behind it and how we work.
 
-Project VE is a learning product for individual learners and organisations. This Wiki is its shared workbook: product knowledge, decisions and how we work. Executable guardrails, tests, migrations and technical evidence stay in the [repository](https://github.com/scothinks/project-ve).
+- **[Product](Product)** — capabilities, accepted decisions and release distinctions.
+- **[Working guide](Working-guide)** — issues, initiatives, validation and handover.
+- **[AI authoring Phase 3](AI-authoring-Phase-3)** — the current focused initiative.
 
-- **Product:** structured courses, editorial publishing, Org Mode, AI authoring, media and supporting learner experiences.
-- **Current initiative:** AI authoring Phase 3 — an editable outline and recoverable staged course drafting, tracked in [#67](https://github.com/scothinks/project-ve/issues/67) and [#68](https://github.com/scothinks/project-ve/issues/68).
-- **Product backlog:** [open issues](https://github.com/scothinks/project-ve/issues). Work enters an initiative when selected; every issue does not need an active epic.
+[Current initiative board](https://github.com/users/scothinks/projects/1) · [Product backlog](https://github.com/scothinks/project-ve/issues?q=is%3Aopen%20label%3Astatus%3Abacklog) · [All issues](https://github.com/scothinks/project-ve/issues)
 
-A GitHub Project represents one focused initiative or epic within Project VE. Issues hold the live work status; this Wiki explains the product and the intended outcomes. Local validation and hosted release readiness are separate claims.
+Project VE is the product and repository. A **GitHub Project is one initiative or epic** within it; several can run when needed. Unselected work stays in the product backlog. Issues provide live progress, so this handbook does not maintain a second status list.
+
+Executable guardrails, code, tests, migrations and technical evidence remain in the [repository](https://github.com/scothinks/project-ve). Historical plans preserve context; this handbook provides the current human overview. Keep it short and update it when a decision, capability or working practice changes.
