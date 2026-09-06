@@ -4,7 +4,7 @@
 
 **Org Mode.** Organisations reuse the learner, mission, XP, assessment and reward systems with scoped access and entitlements. The accepted foundation includes a three-level unit hierarchy, instructor evidence and interventions, reminders and activity. We extend these systems instead of introducing parallel engines or currencies.
 
-**AI authoring.** AI assists editors with retained candidates, visible progress, cost confirmation and explicit application. Closing a result does not discard it. Page assistance and quiz/additional-lesson assistance are locally complete. Phase 3 of [AI Authoring](AI-Authoring) extends this to editable course outlines and recoverable staged drafts. Contextual image work, legacy retirement and wider release qualification remain separately scoped work.
+**AI authoring.** AI assists editors with retained candidates, visible progress, cost confirmation and explicit application. Closing a result does not discard it. Page, quiz/additional-lesson and Phase 3 course assistance are locally complete, including editable outlines and recoverable staged drafts. Phase 4 contextual image work is the current [AI Authoring](AI-Authoring) scope; legacy retirement and wider release qualification remain separately tracked.
 
 **Media.** Private media, versioned attachments and rights/withdrawal controls support editorial and learner delivery. Inline image, audio and video are discretionary, including legacy required flags; an empty placeholder must not become a substitute publishing gate. Cover requirements and safeguards for actually attached assets remain. Direct audio/video upload readiness for institutional pilots is tracked separately in [#77](https://github.com/scothinks/project-ve/issues/77); rights/provenance review is [#80](https://github.com/scothinks/project-ve/issues/80).
 
@@ -12,7 +12,7 @@
 
 ## Current boundaries
 
-Baseline reviewed **6 September 2026**: engineering remediation, CMS P0, Hybrid LMS P1 and Org Mode P1.5A–F are locally closed. AI authoring Phases 1–2 are also locally validated. These phase names belong to different workstreams; completing AI Phase 2 does not authorise engineering P2 query/index tuning.
+Baseline reviewed **6 September 2026**: engineering remediation, CMS P0, Hybrid LMS P1 and Org Mode P1.5A–F are locally closed. AI authoring Phases 1–3 are also locally validated. These phase names belong to different workstreams; completing AI Phase 2 does not authorise engineering P2 query/index tuning.
 
 Future engineering P2 requires reviewed hosted query evidence and explicit authorisation ([#66](https://github.com/scothinks/project-ve/issues/66)). Enterprise possibilities such as certificates, collaboration, SSO, interoperability and deeper organisation structures are future decisions, not current implementation commitments.
 

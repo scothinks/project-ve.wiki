@@ -6,11 +6,18 @@ Deliver useful AI assistance across editorial authoring: retained, reviewable re
 
 ## Included work
 
-- **Current phase — Phase 3:** [#67 editable outline](https://github.com/scothinks/project-ve/issues/67) and [#68 staged, recoverable drafting](https://github.com/scothinks/project-ve/issues/68). Editors shape one outline, preserve completed lesson work and retry missing or failed work after interruption.
-- **Later phases:** [#69 contextual images and style](https://github.com/scothinks/project-ve/issues/69), [#70 legacy cutover](https://github.com/scothinks/project-ve/issues/70) and [#71 release acceptance](https://github.com/scothinks/project-ve/issues/71).
+- **Locally complete — Phase 3:** [#67 editable outline](https://github.com/scothinks/project-ve/issues/67) and [#68 staged, recoverable drafting](https://github.com/scothinks/project-ve/issues/68). Editors shape one outline, preserve completed lesson work and retry missing or failed work after interruption.
+- **Current phase — Phase 4:** [#69 contextual images and style](https://github.com/scothinks/project-ve/issues/69).
+- **Later phases:** [#70 legacy cutover](https://github.com/scothinks/project-ve/issues/70) and [#71 release acceptance](https://github.com/scothinks/project-ve/issues/71).
 - **Pilot release:** [#63 hosted AI qualification](https://github.com/scothinks/project-ve/issues/63).
 
-Phases 1–2 are locally complete; keep their evidence rather than creating duplicate open tickets. Later work remains backlog until selected and authorised. This Project groups the full initiative; it does not authorise later implementation phases or deployment.
+Phases 1–3 are locally complete; keep their evidence rather than creating duplicate open tickets. Phase 4 is authorised; later work remains backlog until selected and authorised. This Project groups the full initiative; it does not authorise later implementation phases or deployment.
+
+## Local Phase 3 evidence
+
+The reviewed record `docs/ai-authoring-phase-3.md` covers editable outlines, quote/conflict recovery, quiz scope, sequential checkpoints, missing-only retry, explicit atomic save, review/publication and preserved teaching compositions. Its final six browser journeys pass, alongside the recorded database/unit/type/lint checks and 30 guardrails. Eight migrations are applied locally through `20260906220000`; the evidence is not yet published at a linkable application revision.
+
+Deterministic fixtures establish the exercised contracts, not actual model pedagogical quality. No explicit structured outcome-mapping feature is claimed. Hosted replay, real-model quality, latency, outage qualification and pilot activation remain open in #63/#71. No hosted migration, deployment or paid call is implied by local closure.
 
 ## Boundaries and completion
 
