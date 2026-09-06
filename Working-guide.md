@@ -1,3 +1,15 @@
+## Approval starts work and tracking
+
+“Proceed with the plan” or “proceed with phase X” of a shared plan approves that scope and its routine issue/Project tracking. A phase approval covers only that phase. If we are just discussing options and scope is unclear, the agent asks one short question; it does not ask again for approval already given.
+
+The agent checks the repository and existing work, reuses matching Projects/issues (also after reconnecting), creates only what is needed, links acceptance checks and real dependencies, verifies the URLs/statuses, then executes. Evidence-backed status updates and closing completed issues are part of that work. Unrelated backlog is not an invented blocker.
+
+One Project covers a body of work: **AI Authoring includes all its phases**. Related phases reuse it; only a separate initiative needs a new Project. Small fixes need no extra epic. Later phases remain backlog until authorised.
+
+This is agent behaviour while work is active, with updates at meaningful changes—not a background synchronisation service. If access or approval review blocks an action, the agent reports exactly what failed and the smallest needed action; it does not bypass review or silently omit tracking. Existing security and release boundaries still apply.
+
+The durable agent convention is in the repository's `AGENTS.md` (currently a local change awaiting an authorised application commit). Other repositories must adopt the convention in their own loaded instructions; this setup does not change global behaviour.
+
 ## Keep one simple flow
 
 **Backlog → Ready → In progress → Review → Done.** Use `blocked` or `decision-needed` only when helpful; they are flags, not extra stages.
