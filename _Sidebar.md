@@ -7,3 +7,5 @@
 [Working guide](Working-guide)
 
 [AI Authoring](AI-Authoring)
+
+[Identity and entry](Identity-and-entry)

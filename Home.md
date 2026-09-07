@@ -3,7 +3,8 @@ Project VE is a learning product for individuals and organisations. This Wiki is
 - **[Task Log](https://github.com/users/scothinks/projects/2)** — capture unscheduled future work (project access required).
 - **[Product](Product)** — capabilities, accepted decisions and release distinctions.
 - **[Working guide](Working-guide)** — issues, initiatives, validation and handover.
-- **[AI Authoring](AI-Authoring)** — the current focused initiative.
+- **[AI Authoring](AI-Authoring)** — editorial assistance and its release boundaries.
+- **[Identity and entry](Identity-and-entry)** — equal audiences, visual identity and welcome/authentication direction.
 
 [Initiative board (project access required)](https://github.com/users/scothinks/projects/1) · [Product backlog](https://github.com/scothinks/project-ve/issues?q=is%3Aopen%20label%3Astatus%3Abacklog) · [All issues](https://github.com/scothinks/project-ve/issues)
 
