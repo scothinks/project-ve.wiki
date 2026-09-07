@@ -42,7 +42,29 @@ canonical name **Project VE**, including spacing, typographic slash, optical
 relationship, horizontal/compact layouts and small-size use. The slash must
 remain punctuation within the name, not a second symbol. Compare against the
 current Project VE signature in the existing light, dark, mobile and tenant
-contexts. This exploration does not approve the lowercase signature as final.
+contexts. The user now prefers the **Open project v/e** signature; finalisation
+is pending. The canonical name remains **Project VE**.
+
+An additional relationship between **values and education** was recognised
+after the visual exploration. It is underlying brand logic, not the original
+construction rationale or a message the logo must decode. Project VE's broader
+concern is individual development: capability, participation, behaviour,
+perspective and values. An organisation may use the infrastructure for a
+narrower education or training objective without adopting the platform's values
+framing.
+
+This resonates with platform/organisation and individual development/institutional
+objective. These are related perspectives, not a literal equation assigning
+values exclusively to the platform or education exclusively to organisations.
+Neither side is ranked, and their interests are not assumed always to coincide.
+Tenant identity and platform endorsement remain distinct. This does not remove
+platform standards or imply that a tenant endorses a broader brand philosophy.
+
+The design assessment recommends retaining Open exactly as drawn: native slash
+angle at 500 weight, 600-weight letters, existing spacing and lockups. Meaning
+does not justify extra visual emphasis. Keep the slash typographic; do not turn
+it into an icon, diagram or compulsory explanation. “Values and education” is
+not a mandated public descriptor or formal expansion of the canonical name.
 
 Use scroll-craft for the welcome journey's spatial composition and deliberate
 desktop/mobile art direction. The initial direction uses distinct scenes and
