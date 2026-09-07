@@ -33,7 +33,16 @@ the stabilised A geometry. Current blue and typography carry no preference by
 survival. The learner → organisation → co-branding grammar is now a required
 part of the identity. These explorations do not select final type or colour.
 **Do not modify the production Project VE theme during identity convergence.**
-Final geometry, asset production and adoption remain separate decisions.
+Final asset production and adoption remain separate decisions.
+
+The next direction keeps **Aperture A.2, the approved aubergine identity,
+typography system, product grammar and tenant principles unchanged**. Revisit
+only the brand signature: explore **project v/e** as a visual rendering of the
+canonical name **Project VE**, including spacing, typographic slash, optical
+relationship, horizontal/compact layouts and small-size use. The slash must
+remain punctuation within the name, not a second symbol. Compare against the
+current Project VE signature in the existing light, dark, mobile and tenant
+contexts. This exploration does not approve the lowercase signature as final.
 
 Use scroll-craft for the welcome journey's spatial composition and deliberate
 desktop/mobile art direction. The initial direction uses distinct scenes and
