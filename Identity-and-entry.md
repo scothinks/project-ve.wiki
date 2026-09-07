@@ -21,8 +21,19 @@ monogram puzzle; reduce doorway/building associations through naked black/white
 symbol tests; and prove one grammar across favicon, Project VE mark, learner
 surface, organisation surface and organisation co-branding. Context should grow
 around a recognisable individual place. An organisation keeps its own identity.
-Final geometry, typography, asset production and product-theme adoption remain
-separate decisions. Do not treat concept illustrations as final logos.
+The user subsequently selected **Aperture Study A only for convergence**. Its
+mark is still not final. Preserve openness, support, asymmetry, scalability and
+lack of architectural literalness while making the negative space more
+intentional and reducing chain-link, chevron and generic technology associations.
+Hidden-letter puzzles and VE legibility are not requirements.
+
+Explore typography/signature, primary and supporting colour, monochrome/inverse,
+tenant compatibility, light/dark environments and draft identity tokens around
+the stabilised A geometry. Current blue and typography carry no preference by
+survival. The learner → organisation → co-branding grammar is now a required
+part of the identity. These explorations do not select final type or colour.
+**Do not modify the production Project VE theme during identity convergence.**
+Final geometry, asset production and adoption remain separate decisions.
 
 Use scroll-craft for the welcome journey's spatial composition and deliberate
 desktop/mobile art direction. The initial direction uses distinct scenes and
