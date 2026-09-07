@@ -1,30 +1,31 @@
 ## Outcome
 
-Deliver useful AI assistance across editorial authoring: retained, reviewable results; editable course plans; recoverable drafts; contextual images; a safe legacy cutover; and a qualified pilot release.
+Help editors create useful, reviewable learning content with AI: retained results, editable outlines, recoverable course drafts, contextual images and explicit editorial approval.
 
-[Live Project (project access required)](https://github.com/users/scothinks/projects/1) · [Public issue list](https://github.com/scothinks/project-ve/issues?q=is%3Aissue%20AI)
+[Live Project](https://github.com/users/scothinks/projects/1) · [Issue list](https://github.com/scothinks/project-ve/issues?q=is%3Aissue%20AI)
 
-## Included work
+## Course creation decisions
 
-- **Locally complete — Phase 3:** [#67 editable outline](https://github.com/scothinks/project-ve/issues/67) and [#68 staged, recoverable drafting](https://github.com/scothinks/project-ve/issues/68). Editors shape one outline, preserve completed lesson work and retry missing or failed work after interruption.
-- **Current phase — Phase 4:** [#69 contextual images and style](https://github.com/scothinks/project-ve/issues/69).
-- **Later phases:** [#70 legacy cutover](https://github.com/scothinks/project-ve/issues/70) and [#71 release acceptance](https://github.com/scothinks/project-ve/issues/71).
-- **Pilot release:** [#63 hosted AI qualification](https://github.com/scothinks/project-ve/issues/63).
+An author may bring a rough topic, a problem, a complete brief or no clear idea. Course setup offers concrete starting points and help describing learners. A polished prompt or a learner persona is not required. Audience describes teaching needs; it does not set enrolment or access.
 
-Phases 1–3 are locally complete; keep their evidence rather than creating duplicate open tickets. Phase 4 is authorised; later work remains backlog until selected and authorised. This Project groups the full initiative; it does not authorise later implementation phases or deployment.
+The journey is **Shape your idea → Outline → Draft → Review**. Uncertain authors receive one useful clarification at a time, suggested answers, their own-words alternative and a “Not sure yet” route. Confident authors can enter their brief directly. The goal, learner description, tone and lesson count remain editable; suggestions are labelled and author corrections take precedence. Setup stays in memory during in-flow navigation, with an unsaved-change warning; it is not a promise of recovery after reload.
 
-## Local Phase 3 evidence
+Generation has two separate spending decisions. Show **Generate outline · N credits**, then **Generate course draft · N credits**, with the cost beside the action and the later draft charge disclosed before requesting an outline. Catalog work says that no organisation credits are used. Quote records remain an internal consent/accounting boundary: preview reads never generate work, changed prices require another explicit click, and uncertain Start responses reconnect to the retained result without automatically buying another attempt.
 
-The reviewed record `docs/ai-authoring-phase-3.md` covers editable outlines, quote/conflict recovery, quiz scope, sequential checkpoints, missing-only retry, explicit atomic save, review/publication and preserved teaching compositions. Its final six browser journeys pass, alongside the recorded database/unit/type/lint checks and 30 guardrails. Eight migrations are applied locally through `20260906220000`; the evidence is not yet published at a linkable application revision.
+Discovery is separate from outline/draft generation. Bundled starters make no provider call. Adaptive guidance requires an explicitly enabled, bounded platform-funded allowance; it does not deduct organisation credits per clarification. Its funding/monetary limit and capped quality evaluation must be approved before live activation. When unavailable or exhausted, an author can use starting suggestions and edit the brief. The implementation flag defaults off; no live availability is implied by this guidance.
 
-Deterministic fixtures establish the exercised contracts, not actual model pedagogical quality. No explicit structured outcome-mapping feature is claimed. Hosted replay, real-model quality, latency, outage qualification and pilot activation remain open in #63/#71. No hosted migration, deployment or paid call is implied by local closure.
+Completed lessons remain inspectable after interruption; retry retains them and requests unfinished work. Generated results are saved explicitly as editable courses, then reviewed, approved and published in the existing editorial lifecycle. Images remain optional and separately requested; required course covers still apply at publication.
 
-## Boundaries and completion
+## Work and evidence
 
-Reuse the existing AI job, retained-result, credit and editorial lifecycle. Preserve cost confirmation, stale-source protection, explicit application and optional inline media. Results must not silently approve or publish content. General engineering P2 is outside this initiative.
+- Guided setup: [#104 discovery](https://github.com/scothinks/project-ve/issues/104), [#105 pricing and availability](https://github.com/scothinks/project-ve/issues/105), [#106 workspace](https://github.com/scothinks/project-ve/issues/106), [#107 integrated validation and usability](https://github.com/scothinks/project-ve/issues/107).
+- Existing foundations: [#67 editable outlines](https://github.com/scothinks/project-ve/issues/67), [#68 recoverable drafting](https://github.com/scothinks/project-ve/issues/68), [#69 contextual images](https://github.com/scothinks/project-ve/issues/69), [#70 legacy cutover](https://github.com/scothinks/project-ve/issues/70).
+- Hosted release and activation: [#71 release acceptance](https://github.com/scothinks/project-ve/issues/71), [#63 pilot qualification](https://github.com/scothinks/project-ve/issues/63).
 
-Complete when the included issues satisfy their acceptance criteria, integrated evidence is reviewed, legacy compatibility is confirmed and the hosted pilot is explicitly qualified. Local implementation completion and hosted activation are separate milestones. The full journey must meet the release matrix in #71, not just the current phase's checks.
+Issue labels and Project columns hold live progress. Repository plans, migrations and tests hold technical evidence. Automated fixtures establish interaction/security contracts; real-model relevance, novice/experienced-author usability and final shared-identity checks require their own evidence. Local implementation and historical hosted qualification do not establish deployment of this new journey.
 
-Product-wide [release reconciliation #61](https://github.com/scothinks/project-ve/issues/61), [hosted media verification #62](https://github.com/scothinks/project-ve/issues/62) and [CI/release contract #64](https://github.com/scothinks/project-ve/issues/64) are linked dependencies as applicable, rather than extra copies of work in this Project. [Hosted performance evidence #66](https://github.com/scothinks/project-ve/issues/66) remains separate; it is not permission to begin engineering P2.
+## Boundaries
 
-Issue labels and Project columns provide live progress. Update this page only when the outcome, scope, decisions or completion conditions change.
+Reuse the existing jobs, retained results, credit ledger, media registry and editorial lifecycle. Preserve tenant authorization, revision fencing, explicit application and publication. File/URL ingestion and web research are separate scope. [Identity and entry](Identity-and-entry) supplies shared visual foundations; it is not a reason to rebuild completed course infrastructure. General engineering P2 remains outside this initiative.
+
+[Release reconciliation #61](https://github.com/scothinks/project-ve/issues/61), [hosted media verification #62](https://github.com/scothinks/project-ve/issues/62) and [CI/release contract #64](https://github.com/scothinks/project-ve/issues/64) are shared dependencies when applicable. [Hosted performance evidence #66](https://github.com/scothinks/project-ve/issues/66) remains separate.
