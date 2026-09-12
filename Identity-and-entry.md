@@ -31,7 +31,8 @@ Local gate completion and hosted rollout are different facts. B6 holds explicit 
 The final direction and revised copy were accepted on 12 September 2026 under
 [#91](https://github.com/scothinks/project-ve/issues/91). The welcome opens with
 **Live what you learn.** Individuals can try a short lesson before answering its
-question, earning XP and choosing **Save my progress** to create an account.
+question and earning XP. Guests choose **Save my progress** to sign in or create
+an account; signed-in learners receive eligible sample XP automatically.
 Organisation entry stays equally prominent and carries its destination through
 authentication. Welcome remains available on every visit; there is no seen-once
 redirect and no mandatory marketing tour before signing in.
@@ -43,11 +44,27 @@ expanding/compacting shared-learning cards and separate mobile composition.
 Credentials use the existing authentication system; confirmation, recovery,
 consent, CAPTCHA, invitations and organisation access remain real product flows.
 
-Each of the three fixed sample lessons can earn 10 XP once per account. A guest
-can retain earned sample progress for 30 days in the same browser and save it
-after signing in to a confirmed account. Server-verified progress enters the
-existing XP balance; signing up does not itself grant a reward. Learners can
-explore available rewards, with existing eligibility and redemption rules.
+Each of the three fixed sample lessons earns 10 XP once per confirmed account,
+including existing accounts (30 XP maximum across the samples). A guest retains
+sample progress for 30 days in the same browser. Signing in or signing up carries
+that progress into the account automatically; registration itself grants no XP.
+
+Authentication continues to its normal destination. New-user welcome and
+assessment, password recovery and organisation entry are not interrupted by a
+saving screen. Server-verified sample progress is awarded through a separate
+background request. Temporary failures retry without blocking learning; pending
+progress can be retried when the learner returns in the same browser. Repeated
+answers, requests or browsers do not award a sample twice.
+
+New sample awards update the existing XP balance and are recorded in notifications,
+subject to notification preferences. They do not open a toast, saving screen or
+push-permission prompt during welcome/assessment. Rewards retain their existing
+eligibility and redemption rules.
+
+The reward card leads with **You’ve put a new idea to the test.**, then a smaller
+**+10 XP earned** chip, the sentence **Lessons and missions earn XP you can use
+for rewards.**, the save action for guests and the existing 30-day fine print.
+Do not repeat the XP amount or place account-creation explanation beneath the CTA.
 
 The static scroll-craft proposal is retained as design evidence. It remains an
 isolated prototype; the connected implementation is in the React application.
