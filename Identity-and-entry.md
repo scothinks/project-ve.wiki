@@ -1,6 +1,6 @@
 # Identity and entry experience
 
-Project VE serves individual learners and organisations equally. The entry direction gives **Start learning** and **Create an organisation** equal prominence; organisation creation is self-service after authentication. [Identity & Entry](https://github.com/users/scothinks/projects/3) is the single initiative Project. Its issues hold live execution and evidence.
+Project VE serves individual learners and organisations equally. The entry direction gives **Try a lesson** and **Create an organisation** equal prominence; organisation creation is self-service after authentication. [Identity & Entry](https://github.com/users/scothinks/projects/3) is the single initiative Project. Its issues hold live execution and evidence.
 
 ## Frozen creative identity
 
@@ -26,10 +26,32 @@ Tenant identity uses existing authorised name/short-name/logo data and a subordi
 
 Local gate completion and hosted rollout are different facts. B6 holds explicit local qualification and hosted approval/evidence conditions. A local build or G6 pass does not authorise deployment. The published plan/ledger are supporting specifications and baseline evidence, not a live competing task system.
 
-## Separate entry journey
+## Approved entry journey
 
-[#91](https://github.com/scothinks/project-ve/issues/91) retains the immersive welcome and context-aware login/signup journey, equal direct learner/organisation actions, readiness behaviour and recovery return-destination work. Use scroll-craft for deliberate desktop/mobile spatial composition with accessible fallbacks. Authentication remains immediately usable without a marketing tour.
+The final direction and revised copy were accepted on 12 September 2026 under
+[#91](https://github.com/scothinks/project-ve/issues/91). The welcome opens with
+**Live what you learn.** Individuals can try a short lesson before answering its
+question, earning XP and choosing **Save my progress** to create an account.
+Organisation entry stays equally prominent and carries its destination through
+authentication. Welcome remains available on every visit; there is no seen-once
+redirect and no mandatory marketing tour before signing in.
 
-Journey planning can proceed independently of adoption. Connected integration consumes the accepted shared token/signature contracts; adoption neither blocks on nor claims completion of #91. Its performance/fallback budgets and focused authentication, redirect, invitation, consent, CAPTCHA, tenant-isolation and production-browser checks remain its own acceptance conditions. Essential information and controls must work without expensive media, 3D or motion.
+The compact account experience switches between login and signup with the
+reference's horizontal circle sweep on desktop and vertical sweep on mobile.
+Reduced motion presents the settled states directly. The welcome retains its
+expanding/compacting shared-learning cards and separate mobile composition.
+Credentials use the existing authentication system; confirmation, recovery,
+consent, CAPTCHA, invitations and organisation access remain real product flows.
 
-Production source/technical evidence belongs in the repository; durable product decisions here; live progress in issues and the existing Project. Historical review exports remain supporting creative evidence, not a deployed application.
+Each of the three fixed sample lessons can earn 10 XP once per account. A guest
+can retain earned sample progress for 30 days in the same browser and save it
+after signing in to a confirmed account. Server-verified progress enters the
+existing XP balance; signing up does not itself grant a reward. Learners can
+explore available rewards, with existing eligibility and redemption rules.
+
+The static scroll-craft proposal is retained as design evidence. It remains an
+isolated prototype; the connected implementation is in the React application.
+The approved source copy inventory keeps its 251 stable IDs for future edits.
+[Implementation and qualification](https://github.com/scothinks/project-ve/blob/codex/identity-adoption-b0/docs/evidence/theme-adoption/entry-integration.md)
+records technical evidence and release limits. Live status stays in #91, #102
+and the existing Project. Local qualification does not authorise hosted rollout.
